@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build & coverage output
+build/
+dist/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Local uploads, databases & logs
+uploads/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+npm-debug.log*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+tmp/
