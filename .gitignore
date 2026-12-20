@@ -16,6 +16,7 @@ coverage/
 *.pfx
 *service-account*.json
 *firebase-adminsdk*.json
+firebase-applet-config.json
 
 # Local uploads, databases & logs
 uploads/
